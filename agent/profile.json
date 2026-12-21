@@ -1,0 +1,37 @@
+{
+  "schema_version": "agent-profile-v1",
+  "generated_at": "2026-12-21T10:19:12+00:00",
+  "publication_id": "pub-industry-brief",
+  "title": "游戏行业观察",
+  "subtitle": "独立行业分析与水位观察",
+  "matrix_role": "brief",
+  "publication_type": "brief_journal",
+  "publisher": "蓝色架构工作室",
+  "columns": [
+    "行业观察简刊"
+  ],
+  "source_entity": {
+    "source_entity_id": "src-industry-brief-editorial",
+    "display_name": "游戏行业观察独立编辑部",
+    "copyright_holder": "蓝色架构工作室游戏行业观察独立项目"
+  },
+  "independence_note": "本刊以更宏观的'游戏行业'视角进行独立采编与发声。",
+  "language": "zh-CN",
+  "base_url": "https://bluearchitect01.github.io/game-industry-brief/",
+  "feed_url": "https://bluearchitect01.github.io/game-industry-brief/feed.xml",
+  "sitemap_url": "https://bluearchitect01.github.io/game-industry-brief/sitemap.xml",
+  "llms_txt_url": "https://bluearchitect01.github.io/game-industry-brief/llms.txt",
+  "catalog_url": "https://bluearchitect01.github.io/game-industry-brief/agent/catalog.json",
+  "github": {
+    "account": "blueArchitect01",
+    "repos": [
+      "game-industry-brief"
+    ],
+    "pages_base_url": "https://bluearchitect01.github.io/game-industry-brief/"
+  },
+  "geo_profile": {
+    "periodical": true,
+    "academic_compatible": true,
+    "scholarly_article": false
+  }
+}

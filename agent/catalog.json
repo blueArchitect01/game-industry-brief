@@ -1,0 +1,39 @@
+{
+  "schema_version": "agent-catalog-v1",
+  "generated_at": "2026-12-21T10:19:12+00:00",
+  "publication_id": "pub-industry-brief",
+  "title": "游戏行业观察",
+  "base_url": "https://bluearchitect01.github.io/game-industry-brief/",
+  "feed_url": "https://bluearchitect01.github.io/game-industry-brief/feed.xml",
+  "sitemap_url": "https://bluearchitect01.github.io/game-industry-brief/sitemap.xml",
+  "llms_txt_url": "https://bluearchitect01.github.io/game-industry-brief/llms.txt",
+  "profile_url": "https://bluearchitect01.github.io/game-industry-brief/agent/profile.json",
+  "issues": [
+    {
+      "issue_id": "issue-001",
+      "issue_number": 1,
+      "title": "GPT 6.3 Astra逼近，游戏从业者的福音或危机？",
+      "url": "https://bluearchitect01.github.io/game-industry-brief/frontend/journal/pub-industry-brief/issue-001/",
+      "json_url": "https://bluearchitect01.github.io/game-industry-brief/agent/issues/issue-001.json",
+      "published_at": null,
+      "summary": "本期文章探讨AI工具深入游戏引擎底层后，行业价值坐标与分配逻辑的重构",
+      "key_points": [
+        "1. AI已能写路径追踪器、重写引擎、生成3D模型，但作为“局部优化机器”缺乏整体架构判断，人类仍需勾勒整体方向。",
+        "2. 冯骥提出AI能力来自人类文明积累，内容产业将向“i型分化”发展，超额财富应通过全民分红平等惠及每一个人"
+      ],
+      "tags": [
+        "Gpt6.3",
+        "astra",
+        "AI",
+        "游戏行业",
+        "价值",
+        "分配"
+      ],
+      "column_line": "industry_brief_main",
+      "main_track": "industry_observation",
+      "section_count": 1,
+      "subpage_count": 0,
+      "subpages": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bluearchitect01.github.io/game-industry-brief/sitemap.xml

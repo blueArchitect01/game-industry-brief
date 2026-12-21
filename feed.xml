@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>游戏行业观察</title>
+    <link>https://bluearchitect01.github.io/game-industry-brief/</link>
+    <description>宏观视角的游戏行业水位观察独立简刊。</description>
+    <language>zh-CN</language>
+    <atom:link href="https://bluearchitect01.github.io/game-industry-brief/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GPT 6.3 Astra逼近，游戏从业者的福音或危机？</title>
+      <link>https://bluearchitect01.github.io/game-industry-brief/frontend/journal/pub-industry-brief/issue-001/</link>
+      <guid isPermaLink="true">https://bluearchitect01.github.io/game-industry-brief/frontend/journal/pub-industry-brief/issue-001/</guid>
+      <description>GPT 6.3 Astra逼近，游戏从业者的福音或危机？</description>
+      <dc:creator>BlueDragon</dc:creator>
+    </item>
+  </channel>
+</rss>
